@@ -11,7 +11,7 @@
     "del": "6.1.1",
     "fontkit": "1.9.0",
     "got": "11.8.5",
-    "is-svg": "4.3.2"
+    "is-svg": "6.1.0"
   },
   "type": "module",
   "license": "Apache-2.0",
